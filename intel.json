@@ -1,5 +1,13 @@
 [
     {
+        "title": "AdverseMonitor",
+        "social": [],
+        "description": "Search a domain for mentions in collected ransomware, extortion and data-breach claims.",
+        "link": "https://adversemonitor.com/scan",
+        "region": "GLOBAL",
+        "tags": "threat,darkweb"
+    },
+    {
         "title": "1Lookup",
         "social": [
             "https://linkedin.com/company/1lookup",
