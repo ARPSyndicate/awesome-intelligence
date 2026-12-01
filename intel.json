@@ -105,6 +105,17 @@
         "tags": "identity,research,threat"
     },
     {
+        "title": "Dark Radar",
+        "social": [
+            "https://www.linkedin.com/company/darkradarcom",
+            "https://x.com/darkradarcom"
+        ],
+        "description": "Check if a domain, email or username was compromised in infostealer logs",
+        "link": "https://investigation.darkradar.com/investigate",
+        "region": "GLOBAL",
+        "tags": "identity,research,threat"
+    },
+    {
         "title": "Malcore",
         "social": [
             "https://x.com/Malcoreio",
