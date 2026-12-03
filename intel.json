@@ -5109,5 +5109,12 @@
         "link": "https://github.com/mvanhorn/last30days-skill",
         "region": "GLOBAL",
         "tags": "clearweb,research,artificial-intelligence"
+    },
+    {
+        "title": "BreachDetect",
+        "description": "Monitors 44B+ stealer-log records from 37 million infected machines and 16.3B records from 808 breached databases for a company's leaked logins. Free domain check, no signup.",
+        "link": "https://breachdetect.net/domain-breach-check",
+        "region": "GLOBAL",
+        "tags": "identity,threat"
     }
 ]
