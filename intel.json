@@ -5109,5 +5109,12 @@
         "link": "https://github.com/mvanhorn/last30days-skill",
         "region": "GLOBAL",
         "tags": "clearweb,research,artificial-intelligence"
+    },
+    {
+        "title": "Domain Contact & Tech Stack Enricher",
+        "description": "Hosted Apify Actor and Streamable HTTP MCP server extracting public domain contacts, MX/SPF/DMARC email hygiene records, social links, and web tech stacks from any business domain.",
+        "link": "https://apify.com/salmon_chaparral/domain-contact-tech-enricher",
+        "region": "GLOBAL",
+        "tags": "clearweb,identity,research"
     }
 ]
