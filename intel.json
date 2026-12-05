@@ -5109,5 +5109,12 @@
         "link": "https://github.com/mvanhorn/last30days-skill",
         "region": "GLOBAL",
         "tags": "clearweb,research,artificial-intelligence"
+    },
+    {
+        "title": "OSINT.SX",
+        "description": "Checks which of hundreds of sites and services an email address, phone number or username is registered on, with each site's profile details; also X username history, Steam, Valorant, Epic Games and Google (Gaia ID) lookups, an API and an MCP server. Paid plans.",
+        "link": "https://osint.sx",
+        "region": "GLOBAL",
+        "tags": "clearweb,identity"
     }
 ]
