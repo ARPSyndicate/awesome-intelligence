@@ -5109,5 +5109,12 @@
         "link": "https://github.com/mvanhorn/last30days-skill",
         "region": "GLOBAL",
         "tags": "clearweb,research,artificial-intelligence"
+    },
+    {
+        "title": "GlobalVisions Agent Data",
+        "description": "Live REST and MCP data feeds aggregating SEC EDGAR Form 4/8-K filings, CISA KEV and NVD CVE vulnerability intelligence, EU TED public tenders, FDA recalls, and DeFi protocol risk metrics.",
+        "link": "https://globalvisions.it/agent-data/",
+        "region": "GLOBAL",
+        "tags": "clearweb,research,threat"
     }
 ]
