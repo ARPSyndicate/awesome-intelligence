@@ -4846,6 +4846,13 @@
         "tags": "identity"
     },
     {
+        "title": "Permafind",
+        "description": "Free, no-login reader for public Reddit posts, comment threads, user profiles and subreddits, labeling available deleted and removed items, with subreddit and user keyword search by date.",
+        "link": "https://permafind.com",
+        "region": "GLOBAL",
+        "tags": "identity,research"
+    },
+    {
         "title": "ProPublica",
         "description": "ProPublica is an independent, non-profit newsroom that produces investigative journalism in the public interest.",
         "link": "https://propublica.org",
