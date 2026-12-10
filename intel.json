@@ -5109,5 +5109,12 @@
         "link": "https://github.com/mvanhorn/last30days-skill",
         "region": "GLOBAL",
         "tags": "clearweb,research,artificial-intelligence"
+    },
+    {
+        "title": "RemoveDog Metadata Inspector",
+        "description": "Browser-local, zero-upload inspector for JPEG, PNG, and WebP files that parses EXIF, GPS, XMP, IPTC DigitalSourceType, PNG AI workflow chunks, and C2PA/JUMBF container markers client-side (MIT open-source parser).",
+        "link": "https://remove.dog/tools/metadata-inspector",
+        "region": "GLOBAL",
+        "tags": "privacy,research,artificial-intelligence"
     }
 ]
