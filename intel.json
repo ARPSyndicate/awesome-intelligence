@@ -5109,5 +5109,12 @@
         "link": "https://github.com/mvanhorn/last30days-skill",
         "region": "GLOBAL",
         "tags": "clearweb,research,artificial-intelligence"
+    },
+    {
+        "title": "FairValid",
+        "description": "Search for business contacts with FairMatch and verify supplied email addresses through a web app, API or hosted MCP server. Requires an account; free monthly credits and paid usage are available.",
+        "link": "https://fairvalid.com",
+        "region": "GLOBAL",
+        "tags": "research"
     }
 ]
