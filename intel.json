@@ -5109,5 +5109,12 @@
         "link": "https://github.com/mvanhorn/last30days-skill",
         "region": "GLOBAL",
         "tags": "clearweb,research,artificial-intelligence"
+    },
+    {
+        "title": "Permafind",
+        "description": "Free, no-login web reader for public Reddit posts, comments, deleted or removed items, hidden profiles, and in-browser user activity insights. Supports reddit.com to permafind.com URL swap, scoped date/keyword search, and X post snapshot lookup.",
+        "link": "https://permafind.com",
+        "region": "GLOBAL",
+        "tags": "clearweb,identity"
     }
 ]
