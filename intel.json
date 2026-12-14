@@ -5109,5 +5109,12 @@
         "link": "https://github.com/mvanhorn/last30days-skill",
         "region": "GLOBAL",
         "tags": "clearweb,research,artificial-intelligence"
+    },
+    {
+        "title": "The Octopus Files",
+        "description": "Free keyword search over declassified government records (FBI Jimmy Hoffa file, Canada's Project Second Storey UFO files, Black Dahlia case files, Pentagon PURSUE UAP releases, Presidential Library UAP records), with the source PDF and page for every hit. No sign-up.",
+        "link": "https://mcp.theoctopusfiles.com/preview",
+        "region": "GLOBAL",
+        "tags": "research"
     }
 ]
