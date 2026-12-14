@@ -5109,5 +5109,15 @@
         "link": "https://github.com/mvanhorn/last30days-skill",
         "region": "GLOBAL",
         "tags": "clearweb,research,artificial-intelligence"
+    },
+    {
+        "title": "Iris",
+        "social": [
+            "https://x.com/iris_intel_app"
+        ],
+        "description": "Crypto tracing for investigators. Paste a wallet or a transaction; it follows the funds through swaps, bridges and mixers to the wallet or service holding them today, and says whether they can still be frozen.",
+        "link": "https://iriscan.app",
+        "region": "GLOBAL",
+        "tags": "asset,research,threat"
     }
 ]
