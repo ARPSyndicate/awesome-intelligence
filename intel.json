@@ -5109,5 +5109,12 @@
         "link": "https://github.com/mvanhorn/last30days-skill",
         "region": "GLOBAL",
         "tags": "clearweb,research,artificial-intelligence"
+    },
+    {
+        "title": "Company Registry Filings MCP",
+        "description": "Open-source MCP server that lets AI agents search registered companies and read company records and filing metadata for due-diligence research.",
+        "link": "https://github.com/siopenany/just-mcps/tree/main/packages/company-registry-filings-mcp",
+        "region": "GLOBAL",
+        "tags": "research,clearweb"
     }
 ]
