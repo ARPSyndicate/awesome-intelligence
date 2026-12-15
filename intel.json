@@ -5109,5 +5109,12 @@
         "link": "https://github.com/mvanhorn/last30days-skill",
         "region": "GLOBAL",
         "tags": "clearweb,research,artificial-intelligence"
+    },
+    {
+        "title": "vimplement OFAC Sanctions Checker",
+        "description": "US Treasury OFAC SDN entity, sanctions program, and cryptocurrency wallet screening tool with a public zero-auth JSON endpoint.",
+        "link": "https://vimplement-tools.pages.dev/ofac-sanctions-checker/",
+        "region": "GLOBAL",
+        "tags": "threat,research"
     }
 ]
