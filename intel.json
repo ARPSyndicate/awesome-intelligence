@@ -5113,7 +5113,7 @@
     {
         "title": "BrowserBox",
         "description": "Commercial self-hosted remote browser isolation (RBI) for inspecting untrusted links and OSINT targets off-endpoint with DLP policy, Tor routing, and flipbook recording.",
-        "link": "https://browserbox.io/go/int-awesome-intelligence?to=evaluate",
+        "link": "https://browserbox.io",
         "region": "GLOBAL",
         "tags": "threat,research,darkweb"
     }
