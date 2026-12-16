@@ -5109,5 +5109,12 @@
         "link": "https://github.com/mvanhorn/last30days-skill",
         "region": "GLOBAL",
         "tags": "clearweb,research,artificial-intelligence"
+    },
+    {
+        "title": "DexTrading",
+        "description": "Live smart-money map for Solana, Ethereum and BNB Chain: the tokens proven wallets buy now and the top traders by recent profit, with dated daily crypto narratives on DEXes and coin pages that show who created a coin.",
+        "link": "https://dextrading.com/top-traders",
+        "region": "GLOBAL",
+        "tags": "asset,research"
     }
 ]
