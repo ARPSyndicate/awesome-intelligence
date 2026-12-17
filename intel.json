@@ -5109,5 +5109,12 @@
         "link": "https://github.com/mvanhorn/last30days-skill",
         "region": "GLOBAL",
         "tags": "clearweb,research,artificial-intelligence"
+    },
+    {
+        "title": "VantaPrism Cybercrime Intelligence",
+        "description": "Free infostealer exposure search for email addresses, usernames, domains and IPs, with no account needed. For a domain it shows the subdomains and login URLs seen on infected machines. Also available as a free API.",
+        "link": "https://vantaprism.io/threat-report",
+        "region": "GLOBAL",
+        "tags": "identity,threat"
     }
 ]
