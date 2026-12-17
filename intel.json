@@ -5314,5 +5314,12 @@
     "description": "Daily verified U.S. SEC EDGAR Form D operating startup funding raises with pooled funds/SPVs stripped, capital deltas, verified domains, ATS hiring signals, free JSON API, Clay CSV, and stdio MCP server.",
     "region": "U.S.A.",
     "tags": "asset,research"
+  },
+  {
+    "title": "VantaPrism Cybercrime Intelligence",
+    "description": "Free infostealer exposure search for email addresses, usernames, domains and IPs, with no account needed. For a domain it shows the subdomains and login URLs seen on infected machines. Also available as a free API.",
+    "link": "https://vantaprism.io/threat-report",
+    "region": "GLOBAL",
+    "tags": "identity,threat"
   }
 ]
