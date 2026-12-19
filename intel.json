@@ -5185,5 +5185,12 @@
     "description": "100+ live pay-per-call OSINT, blockchain/wallet forensics, OFAC sanctions screening, smart-contract security, DNS/WHOIS/SSL intel, and DeFi REST & MCP endpoints (Base/Solana USDC via x402 v2 & MPP, no signup).",
     "region": "GLOBAL",
     "tags": "crypto,threat,domain"
+  },
+  {
+    "title": "GlobalVisions Agent Data",
+    "link": "https://globalvisions.it/agent-data/",
+    "description": "Live REST and MCP data feeds aggregating SEC EDGAR Form 4/8-K filings, CISA KEV and NVD CVE vulnerability intelligence, EU TED public tenders, FDA recalls, and DeFi protocol risk metrics.",
+    "region": "GLOBAL",
+    "tags": "clearweb,research,threat"
   }
 ]
