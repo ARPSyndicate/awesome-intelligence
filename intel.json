@@ -5107,5 +5107,12 @@
     "description": "Keyless live RDAP domain registration, 78-TLD aftermarket nameserver, public developer handle and USPTO trademark lookup tool.",
     "region": "GLOBAL",
     "tags": "domain,identity"
+  },
+  {
+    "title": "H1DR4 Incident Map",
+    "link": "https://h1dr4.dev/map",
+    "description": "Free public map for browsing Police.uk incident records in England and Wales. Published locations are approximate and coverage varies by police force and month.",
+    "region": "EUROPE",
+    "tags": "research"
   }
 ]
