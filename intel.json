@@ -5199,5 +5199,12 @@
     "description": "Browser-local, zero-upload inspector for JPEG, PNG, and WebP files that parses EXIF, GPS, XMP, IPTC DigitalSourceType, PNG AI workflow chunks, and C2PA/JUMBF container markers client-side (MIT open-source parser).",
     "region": "GLOBAL",
     "tags": "privacy,research,artificial-intelligence"
+  },
+  {
+    "title": "FairValid",
+    "link": "https://fairvalid.com",
+    "description": "Search for business contacts with FairMatch and verify supplied email addresses through a web app, API or hosted MCP server. Requires an account; free monthly credits and paid usage are available.",
+    "region": "GLOBAL",
+    "tags": "research"
   }
 ]
