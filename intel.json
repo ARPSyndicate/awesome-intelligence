@@ -5101,5 +5101,19 @@
     "social": [
       "https://github.com/coderockers"
     ]
+  },
+  {
+    "title": "Have I Been Ransomed?",
+    "link": "https://haveibeenransom.com",
+    "description": "Search emails, phone numbers or company names in data leaked by ransomware gangs, stealers and data breaches.",
+    "region": "GLOBAL",
+    "tags": "identity,threat"
+  },
+  {
+    "title": "Breach House",
+    "link": "https://breach.house",
+    "description": "Search ransomware and breach posts from leak sites, with the source and discovery date of each post.",
+    "region": "GLOBAL",
+    "tags": "threat,darkweb"
   }
 ]
