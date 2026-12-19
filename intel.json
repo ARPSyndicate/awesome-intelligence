@@ -5213,5 +5213,12 @@
     "description": "Free keyword search over declassified government records (FBI Jimmy Hoffa file, Canada's Project Second Storey UFO files, Black Dahlia case files, Pentagon PURSUE UAP releases, Presidential Library UAP records), with the source PDF and page for every hit. No sign-up.",
     "region": "GLOBAL",
     "tags": "research"
+  },
+  {
+    "title": "Webin GovCon Recompete Radar",
+    "link": "https://webinstudio-plugins.github.io/webin-studio-products/govcon-radar.html",
+    "description": "Zero-signup live explorer and open-source MIT Python CLI for USASpending.gov v2 federal & defense prime contracts, expiring contract recompetes, contractor obligation profiles, agency budgets, and US Federal Register v1 rulemaking.",
+    "region": "U.S.A.",
+    "tags": "clearweb,research"
   }
 ]
