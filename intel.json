@@ -5272,5 +5272,12 @@
     "description": "Live smart-money map for Solana, Ethereum and BNB Chain: the tokens proven wallets buy now and the top traders by recent profit, with dated daily crypto narratives on DEXes and coin pages that show who created a coin.",
     "region": "GLOBAL",
     "tags": "asset,research"
+  },
+  {
+    "title": "12happy DNS Propagation Checker",
+    "link": "https://www.12hpy.com/tools/dns-propagation-checker",
+    "description": "Shows what a domain's nameservers return and what Google, Cloudflare and Quad9 resolvers answer from New York, Amsterdam and Tel Aviv for A, AAAA, CNAME, MX, TXT and NS records, with the remaining TTL. Free, no sign-up.",
+    "region": "GLOBAL",
+    "tags": "clearweb"
   }
 ]
