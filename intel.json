@@ -5133,5 +5133,12 @@
       "https://www.linkedin.com/company/darkradarcom",
       "https://x.com/darkradarcom"
     ]
+  },
+  {
+    "title": "Edgrapi",
+    "link": "https://edgrapi.com",
+    "description": "JSON API and remote MCP server over US public records: SEC EDGAR filings and insider trades, SAM.gov contracts, USAspending awards, lobbying filings and congressional stock trades, each linked to its official source.",
+    "region": "GLOBAL",
+    "tags": "research,identity"
   }
 ]
