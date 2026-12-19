@@ -5171,5 +5171,12 @@
     "description": "Checks which of hundreds of sites and services an email address, phone number or username is registered on, with each site's profile details; also X username history, Steam, Valorant, Epic Games and Google (Gaia ID) lookups, an API and an MCP server. Paid plans.",
     "region": "GLOBAL",
     "tags": "clearweb,identity"
+  },
+  {
+    "title": "BrowserBox",
+    "link": "https://browserbox.io",
+    "description": "Commercial self-hosted remote browser isolation (RBI) for inspecting untrusted links and OSINT targets off-endpoint with DLP policy, Tor routing, and flipbook recording.",
+    "region": "GLOBAL",
+    "tags": "threat,research,darkweb"
   }
 ]
