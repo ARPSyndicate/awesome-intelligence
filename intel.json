@@ -5258,5 +5258,12 @@
     "description": "Open-source MCP server that lets AI agents search registered companies and read company records and filing metadata for due-diligence research.",
     "region": "GLOBAL",
     "tags": "research,clearweb"
+  },
+  {
+    "title": "vimplement OFAC Sanctions Checker",
+    "link": "https://vimplement-tools.pages.dev/ofac-sanctions-checker/",
+    "description": "US Treasury OFAC SDN entity, sanctions program, and cryptocurrency wallet screening tool with a public zero-auth JSON endpoint.",
+    "region": "GLOBAL",
+    "tags": "threat,research"
   }
 ]
