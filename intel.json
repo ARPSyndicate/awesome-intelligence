@@ -5230,5 +5230,12 @@
     "social": [
       "https://x.com/iris_intel_app"
     ]
+  },
+  {
+    "title": "War SITREP",
+    "link": "https://warsitrep.com",
+    "description": "Live map of armed conflicts plus a daily written brief for each of 13 conflict regions, built from open sources. Public pages need no account; the full map needs a free account. Paid plans from $9.99 a month.",
+    "region": "GLOBAL",
+    "tags": "conflict"
   }
 ]
