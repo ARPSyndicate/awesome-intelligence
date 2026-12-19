@@ -5244,5 +5244,12 @@
     "description": "Chrome extension that reads rivals' pricing, terms and changelog pages twice a day, shows what changed, and drafts a weekly memo.",
     "region": "GLOBAL",
     "tags": "clearweb,research,artificial-intelligence"
+  },
+  {
+    "title": "QuorumProof DMARC Checker",
+    "link": "https://quorumproof.com/tools/dmarc-checker/",
+    "description": "Free browser lookup for domain DMARC TXT records (p, sp, adkim, aspf, rua) and draft policy validation without signup.",
+    "region": "GLOBAL",
+    "tags": "domain,dns,security"
   }
 ]
