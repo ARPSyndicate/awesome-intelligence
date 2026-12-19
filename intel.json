@@ -5293,5 +5293,12 @@
     "description": "Gets the transcript of a YouTube video from its link, with or without timestamps, exportable as TXT, SRT, VTT, CSV, JSON, Markdown or PDF. Also available as a Chrome extension, REST API and MCP server.",
     "region": "GLOBAL",
     "tags": "clearweb,research"
+  },
+  {
+    "title": "Proofile",
+    "link": "https://proofile.ai/diligence",
+    "description": "Public-records OSINT and counterparty due diligence tool combining corporate registry, litigation, RDAP/Wayback domain age, and cross-platform handle lookups with cited executive dossiers and free no-signup quick checkers.",
+    "region": "GLOBAL",
+    "tags": "identity,research,artificial-intelligence"
   }
 ]
