@@ -5300,5 +5300,12 @@
     "description": "Public-records OSINT and counterparty due diligence tool combining corporate registry, litigation, RDAP/Wayback domain age, and cross-platform handle lookups with cited executive dossiers and free no-signup quick checkers.",
     "region": "GLOBAL",
     "tags": "identity,research,artificial-intelligence"
+  },
+  {
+    "title": "DOT Verdict",
+    "link": "https://dotverdict.com/",
+    "description": "Real-time US carrier and vessel compliance lookup aggregating FMCSA USDOT/MC safety and out-of-service records, OSHA inspections, and USCG vessel certificates via web UI, REST API, and MCP.",
+    "region": "U.S.A.",
+    "tags": "identity,marine,research"
   }
 ]
