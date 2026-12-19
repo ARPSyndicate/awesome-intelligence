@@ -5251,5 +5251,12 @@
     "description": "Free browser lookup for domain DMARC TXT records (p, sp, adkim, aspf, rua) and draft policy validation without signup.",
     "region": "GLOBAL",
     "tags": "domain,dns,security"
+  },
+  {
+    "title": "Company Registry Filings MCP",
+    "link": "https://github.com/siopenany/just-mcps/tree/main/packages/company-registry-filings-mcp",
+    "description": "Open-source MCP server that lets AI agents search registered companies and read company records and filing metadata for due-diligence research.",
+    "region": "GLOBAL",
+    "tags": "research,clearweb"
   }
 ]
