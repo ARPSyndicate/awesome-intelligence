@@ -5265,5 +5265,12 @@
     "description": "US Treasury OFAC SDN entity, sanctions program, and cryptocurrency wallet screening tool with a public zero-auth JSON endpoint.",
     "region": "GLOBAL",
     "tags": "threat,research"
+  },
+  {
+    "title": "DexTrading",
+    "link": "https://dextrading.com/top-traders",
+    "description": "Live smart-money map for Solana, Ethereum and BNB Chain: the tokens proven wallets buy now and the top traders by recent profit, with dated daily crypto narratives on DEXes and coin pages that show who created a coin.",
+    "region": "GLOBAL",
+    "tags": "asset,research"
   }
 ]
