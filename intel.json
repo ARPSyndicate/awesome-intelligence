@@ -5286,5 +5286,12 @@
     "description": "Free Snapchat analytics tool that shows public Snapchat profiles, Spotlight performance and engagement metrics.",
     "region": "GLOBAL",
     "tags": "identity,research"
+  },
+  {
+    "title": "GetYouTubeTranscript",
+    "link": "https://getyoutubetranscript.com",
+    "description": "Gets the transcript of a YouTube video from its link, with or without timestamps, exportable as TXT, SRT, VTT, CSV, JSON, Markdown or PDF. Also available as a Chrome extension, REST API and MCP server.",
+    "region": "GLOBAL",
+    "tags": "clearweb,research"
   }
 ]
