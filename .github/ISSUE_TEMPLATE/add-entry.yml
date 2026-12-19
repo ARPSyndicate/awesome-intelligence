@@ -1,0 +1,63 @@
+name: Suggest an entry
+description: Propose a resource to add to Awesome Intelligence.
+title: "Add: <tool name>"
+labels: ["entry-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. Fastest path to acceptance is a pull
+        request against `intel.json` (see
+        [CONTRIBUTING.md](../CONTRIBUTING.md)), but this form is fine too.
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      description: Display name of the resource.
+      placeholder: ExampleIntel
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: Canonical URL.
+      placeholder: https://example.com/tool
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: One concrete sentence, ≤ 300 characters. No marketing copy.
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: Region
+      description: GLOBAL by default; else a country/area label.
+      value: GLOBAL
+    validations:
+      required: true
+  - type: input
+    id: tags
+    attributes:
+      label: Tags
+      description: "Comma-separated, no spaces. Vocabulary: clearweb, identity, threat, conflict, asset, darkweb, artificial-intelligence, research, natural, aerial, marine, privacy."
+      placeholder: research,identity
+    validations:
+      required: true
+  - type: textarea
+    id: social
+    attributes:
+      label: Social links (optional)
+      description: One per line.
+      placeholder: |
+        https://x.com/exampleintel
+        https://github.com/exampleintel
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Why this belongs here, any caveats.

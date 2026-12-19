@@ -1,0 +1,42 @@
+name: Validate
+
+on:
+  pull_request:
+    paths:
+      - "intel.json"
+      - "README.md"
+      - "generate.py"
+      - "scripts/**"
+      - ".github/workflows/validate.yml"
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the code (with history, so --diff works)
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Resolve base ref
+        id: base
+        shell: bash
+        run: |
+          if [ -n "${{ github.event.pull_request.base.sha }}" ]; then
+            echo "ref=${{ github.event.pull_request.base.sha }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "ref=HEAD~1" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Schema + README sync
+        run: python3 scripts/validate.py
+      - name: Reachability (new entries only)
+        if: ${{ !contains(github.event.pull_request.labels.*.name, 'skip-reachability') }}
+        run: python3 scripts/validate.py --diff "${{ steps.base.outputs.ref }}" --no-readme-check

@@ -1,0 +1,32 @@
+name: Report a dead or incorrect entry
+description: Flag an entry whose link is dead or whose metadata is wrong.
+title: "Fix: <entry title>"
+labels: ["entry-fix"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Entry title
+      description: As it appears in intel.json / README.md.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - Link is dead
+        - Link redirects to an unrelated site
+        - Title / description is wrong
+        - Tags or region are wrong
+        - Duplicate of another entry
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Evidence (HTTP status, screenshot URL, duplicate title, correct URL, etc.).
+    validations:
+      required: true
