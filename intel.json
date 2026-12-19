@@ -5178,5 +5178,12 @@
     "description": "Commercial self-hosted remote browser isolation (RBI) for inspecting untrusted links and OSINT targets off-endpoint with DLP policy, Tor routing, and flipbook recording.",
     "region": "GLOBAL",
     "tags": "threat,research,darkweb"
+  },
+  {
+    "title": "iAfri x402 APIs",
+    "link": "https://x402.iafri.com",
+    "description": "100+ live pay-per-call OSINT, blockchain/wallet forensics, OFAC sanctions screening, smart-contract security, DNS/WHOIS/SSL intel, and DeFi REST & MCP endpoints (Base/Solana USDC via x402 v2 & MPP, no signup).",
+    "region": "GLOBAL",
+    "tags": "crypto,threat,domain"
   }
 ]
