@@ -5147,5 +5147,15 @@
     "description": "Monitors 44B+ stealer-log records from 37 million infected machines and 16.3B records from 808 breached databases for a company's leaked logins. Free domain check, no signup.",
     "region": "GLOBAL",
     "tags": "identity,threat"
+  },
+  {
+    "title": "WARNPOINT",
+    "link": "https://warnpoint.com",
+    "description": "Live global conflict map of incidents corroborated by two or more outlets, 0-100 country instability scores with history, government travel advisories, satellite before/after imagery and a free MCP server.",
+    "region": "GLOBAL",
+    "tags": "conflict,research",
+    "social": [
+      "https://github.com/warnpoint"
+    ]
   }
 ]
