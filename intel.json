@@ -5237,5 +5237,12 @@
     "description": "Live map of armed conflicts plus a daily written brief for each of 13 conflict regions, built from open sources. Public pages need no account; the full map needs a free account. Paid plans from $9.99 a month.",
     "region": "GLOBAL",
     "tags": "conflict"
+  },
+  {
+    "title": "Cotton for Competitive Intelligence",
+    "link": "https://www.heycotton.app/for/competitive-intelligence",
+    "description": "Chrome extension that reads rivals' pricing, terms and changelog pages twice a day, shows what changed, and drafts a weekly memo.",
+    "region": "GLOBAL",
+    "tags": "clearweb,research,artificial-intelligence"
   }
 ]
