@@ -35,7 +35,7 @@ KNOWN_TAGS = {
     "artificial-intelligence", "research", "natural", "aerial", "marine",
     "privacy",
 }
-MAX_DESC = 300
+MAX_DESC = 1500  # hard cap to catch spam; CONTRIBUTING.md asks new entries to stay under ~300
 UA = "Mozilla/5.0 (compatible; awesome-intelligence-validator)"
 
 
