@@ -5122,5 +5122,16 @@
     "description": "Search a domain for mentions in collected ransomware, extortion and data-breach claims.",
     "region": "GLOBAL",
     "tags": "threat,darkweb"
+  },
+  {
+    "title": "Dark Radar",
+    "link": "https://investigation.darkradar.com/investigate",
+    "description": "Check if a domain, email or username was compromised in infostealer logs",
+    "region": "GLOBAL",
+    "tags": "identity,research,threat",
+    "social": [
+      "https://www.linkedin.com/company/darkradarcom",
+      "https://x.com/darkradarcom"
+    ]
   }
 ]
