@@ -5279,5 +5279,12 @@
     "description": "Shows what a domain's nameservers return and what Google, Cloudflare and Quad9 resolvers answer from New York, Amsterdam and Tel Aviv for A, AAAA, CNAME, MX, TXT and NS records, with the remaining TTL. Free, no sign-up.",
     "region": "GLOBAL",
     "tags": "clearweb"
+  },
+  {
+    "title": "SnapDataHub",
+    "link": "https://snapdatahub.com/",
+    "description": "Free Snapchat analytics tool that shows public Snapchat profiles, Spotlight performance and engagement metrics.",
+    "region": "GLOBAL",
+    "tags": "identity,research"
   }
 ]
