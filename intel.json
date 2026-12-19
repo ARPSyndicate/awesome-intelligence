@@ -5115,5 +5115,12 @@
     "description": "Search ransomware and breach posts from leak sites, with the source and discovery date of each post.",
     "region": "GLOBAL",
     "tags": "threat,darkweb"
+  },
+  {
+    "title": "AdverseMonitor",
+    "link": "https://adversemonitor.com/scan",
+    "description": "Search a domain for mentions in collected ransomware, extortion and data-breach claims.",
+    "region": "GLOBAL",
+    "tags": "threat,darkweb"
   }
 ]
