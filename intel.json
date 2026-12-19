@@ -5140,5 +5140,12 @@
     "description": "JSON API and remote MCP server over US public records: SEC EDGAR filings and insider trades, SAM.gov contracts, USAspending awards, lobbying filings and congressional stock trades, each linked to its official source.",
     "region": "GLOBAL",
     "tags": "research,identity"
+  },
+  {
+    "title": "BreachDetect",
+    "link": "https://breachdetect.net/domain-breach-check",
+    "description": "Monitors 44B+ stealer-log records from 37 million infected machines and 16.3B records from 808 breached databases for a company's leaked logins. Free domain check, no signup.",
+    "region": "GLOBAL",
+    "tags": "identity,threat"
   }
 ]
