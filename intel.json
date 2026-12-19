@@ -5220,5 +5220,15 @@
     "description": "Zero-signup live explorer and open-source MIT Python CLI for USASpending.gov v2 federal & defense prime contracts, expiring contract recompetes, contractor obligation profiles, agency budgets, and US Federal Register v1 rulemaking.",
     "region": "U.S.A.",
     "tags": "clearweb,research"
+  },
+  {
+    "title": "Iris",
+    "link": "https://iriscan.app",
+    "description": "Crypto tracing for investigators. Paste a wallet or a transaction; it follows the funds through swaps, bridges and mixers to the wallet or service holding them today, and says whether they can still be frozen.",
+    "region": "GLOBAL",
+    "tags": "asset,research,threat",
+    "social": [
+      "https://x.com/iris_intel_app"
+    ]
   }
 ]
