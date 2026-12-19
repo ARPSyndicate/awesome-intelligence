@@ -5157,5 +5157,12 @@
     "social": [
       "https://github.com/warnpoint"
     ]
+  },
+  {
+    "title": "Domain Contact & Tech Stack Enricher",
+    "link": "https://apify.com/salmon_chaparral/domain-contact-tech-enricher",
+    "description": "Hosted Apify Actor and Streamable HTTP MCP server extracting public domain contacts, MX/SPF/DMARC email hygiene records, social links, and web tech stacks from any business domain.",
+    "region": "GLOBAL",
+    "tags": "clearweb,identity,research"
   }
 ]
