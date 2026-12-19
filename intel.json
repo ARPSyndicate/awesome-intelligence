@@ -5192,5 +5192,12 @@
     "description": "Live REST and MCP data feeds aggregating SEC EDGAR Form 4/8-K filings, CISA KEV and NVD CVE vulnerability intelligence, EU TED public tenders, FDA recalls, and DeFi protocol risk metrics.",
     "region": "GLOBAL",
     "tags": "clearweb,research,threat"
+  },
+  {
+    "title": "RemoveDog Metadata Inspector",
+    "link": "https://remove.dog/tools/metadata-inspector",
+    "description": "Browser-local, zero-upload inspector for JPEG, PNG, and WebP files that parses EXIF, GPS, XMP, IPTC DigitalSourceType, PNG AI workflow chunks, and C2PA/JUMBF container markers client-side (MIT open-source parser).",
+    "region": "GLOBAL",
+    "tags": "privacy,research,artificial-intelligence"
   }
 ]
