@@ -5164,5 +5164,12 @@
     "description": "Hosted Apify Actor and Streamable HTTP MCP server extracting public domain contacts, MX/SPF/DMARC email hygiene records, social links, and web tech stacks from any business domain.",
     "region": "GLOBAL",
     "tags": "clearweb,identity,research"
+  },
+  {
+    "title": "OSINT.SX",
+    "link": "https://osint.sx",
+    "description": "Checks which of hundreds of sites and services an email address, phone number or username is registered on, with each site's profile details; also X username history, Steam, Valorant, Epic Games and Google (Gaia ID) lookups, an API and an MCP server. Paid plans.",
+    "region": "GLOBAL",
+    "tags": "clearweb,identity"
   }
 ]
