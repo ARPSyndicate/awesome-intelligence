@@ -5314,5 +5314,15 @@
     "description": "Daily verified U.S. SEC EDGAR Form D operating startup funding raises with pooled funds/SPVs stripped, capital deltas, verified domains, ATS hiring signals, free JSON API, Clay CSV, and stdio MCP server.",
     "region": "U.S.A.",
     "tags": "asset,research"
+  },
+  {
+    "title": "FinHot",
+    "link": "https://finhot.wangdada8208.xyz/en",
+    "description": "Free bilingual China and global financial news intelligence with ranked hot topics, daily and weekly briefings, RSS feeds, a read-only REST API v1 (OpenAPI), and a remote MCP server with no API key required.",
+    "region": "GLOBAL",
+    "tags": "clearweb,artificial-intelligence,research",
+    "social": [
+      "https://github.com/wangdada8208/finhot-mcp"
+    ]
   }
 ]
