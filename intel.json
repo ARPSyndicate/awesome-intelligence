@@ -5314,5 +5314,12 @@
     "description": "Daily verified U.S. SEC EDGAR Form D operating startup funding raises with pooled funds/SPVs stripped, capital deltas, verified domains, ATS hiring signals, free JSON API, Clay CSV, and stdio MCP server.",
     "region": "U.S.A.",
     "tags": "asset,research"
+  },
+  {
+    "title": "Telegram Channel Viewer",
+    "link": "https://scrapingrabbit.com/free-tools/telegram-channel-viewer",
+    "description": "Shows a public Telegram channel without an account or the app: exact subscriber count, description and newest posts with views and links, with CSV export.",
+    "region": "GLOBAL",
+    "tags": "identity,research"
   }
 ]
