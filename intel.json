@@ -5314,5 +5314,12 @@
     "description": "Daily verified U.S. SEC EDGAR Form D operating startup funding raises with pooled funds/SPVs stripped, capital deltas, verified domains, ATS hiring signals, free JSON API, Clay CSV, and stdio MCP server.",
     "region": "U.S.A.",
     "tags": "asset,research"
+  },
+  {
+    "title": "Tianyancha Company Scraper",
+    "link": "https://apify.com/getascraper/tianyancha-company-scraper",
+    "description": "Looks up a Chinese company on Tianyancha by name, credit code or link and returns its legal representative, registered capital, status, shareholders, investments and executives as one record. Exact matching, no login.",
+    "region": "CHINA",
+    "tags": "clearweb,research"
   }
 ]
