@@ -5314,5 +5314,16 @@
     "description": "Daily verified U.S. SEC EDGAR Form D operating startup funding raises with pooled funds/SPVs stripped, capital deltas, verified domains, ATS hiring signals, free JSON API, Clay CSV, and stdio MCP server.",
     "region": "U.S.A.",
     "tags": "asset,research"
+  },
+  {
+    "title": "DianSou",
+    "link": "https://diansou.org/",
+    "description": "Free multilingual search engine for 3.35M+ public Telegram channels, groups, and posts, with AI fake-subscriber and scam detection, a public JSON API, and an open-source MCP server.",
+    "region": "GLOBAL",
+    "tags": "clearweb,threat,research",
+    "social": [
+      "https://github.com/diansou-org/diansou-mcp",
+      "https://t.me/diansou_official"
+    ]
   }
 ]
