@@ -5318,7 +5318,7 @@
   {
     "title": "Tianyancha Company Scraper",
     "link": "https://apify.com/getascraper/tianyancha-company-scraper",
-    "description": "Looks up a Chinese company on Tianyancha by name, credit code or link and returns its legal representative, registered capital, status, shareholders, investments and executives as one record. Exact matching, no login.",
+    "description": "Looks up a Chinese company on Tianyancha by name, credit code or link and returns its legal representative, registered capital, status, shareholders, investments and executives as one record, without a login.",
     "region": "CHINA",
     "tags": "clearweb,research"
   }
