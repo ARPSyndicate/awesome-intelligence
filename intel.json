@@ -5314,5 +5314,17 @@
     "description": "Daily verified U.S. SEC EDGAR Form D operating startup funding raises with pooled funds/SPVs stripped, capital deltas, verified domains, ATS hiring signals, free JSON API, Clay CSV, and stdio MCP server.",
     "region": "U.S.A.",
     "tags": "asset,research"
+      },
+  {
+    "title": "WhoisFreaks",
+    "link": "https://whoisfreaks.com/tools",
+    "description": "Domain and IP lookups: live, historical and reverse WHOIS, DNS records and DNS history, subdomains, SSL certificates, IP geolocation and domain reputation, with APIs and an MCP server.",
+    "region": "GLOBAL",
+    "tags": "clearweb,threat,asset",
+    "social": [
+      "https://www.linkedin.com/company/whoisfreaks/",
+      "https://x.com/whoisfreaks",
+      "https://github.com/WhoisFreaks"
+    ]
   }
 ]
