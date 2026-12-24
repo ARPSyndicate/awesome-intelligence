@@ -5314,5 +5314,15 @@
     "description": "Daily verified U.S. SEC EDGAR Form D operating startup funding raises with pooled funds/SPVs stripped, capital deltas, verified domains, ATS hiring signals, free JSON API, Clay CSV, and stdio MCP server.",
     "region": "U.S.A.",
     "tags": "asset,research"
+  },
+  {
+    "title": "Sophon PDF Redaction Leak Checker",
+    "social": [
+      "https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark"
+    ],
+    "description": "Zero-upload browser and MIT CLI tool that inspects PDF bytes and FlateDecode streams locally for fake black-box overlay redactions, residual DocInfo/XMP metadata, and incremental %%EOF revision history.",
+    "link": "https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/",
+    "region": "GLOBAL",
+    "tags": "privacy,research"
   }
 ]
