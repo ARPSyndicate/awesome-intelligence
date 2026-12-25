@@ -5409,5 +5409,15 @@
     "social": [
       "https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark"
     ]
+  },
+  {
+    "title": "Local Gov Audit Kit",
+    "link": "https://github.com/TaxDollarWatch/local-gov-audit-kit",
+    "description": "MIT-licensed toolkit for auditing local government spending with public records, including request templates, AI agent skills, and Python scripts for spending-anomaly and vendor cross-checks.",
+    "region": "U.S.A.",
+    "tags": "clearweb,research,artificial-intelligence",
+    "social": [
+      "https://github.com/TaxDollarWatch/local-gov-audit-kit"
+    ]
   }
 ]
