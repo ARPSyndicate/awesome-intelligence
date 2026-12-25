@@ -5419,5 +5419,12 @@
     "social": [
       "https://github.com/TaxDollarWatch/local-gov-audit-kit"
     ]
+  },
+  {
+    "title": "Bitpont Bridge Routes",
+    "link": "https://www.bitpont.com/bridge/routes/",
+    "description": "Look up a token by network and contract address to compare the source and destination assets listed for a cross-chain transfer.",
+    "region": "GLOBAL",
+    "tags": "asset,research"
   }
 ]
