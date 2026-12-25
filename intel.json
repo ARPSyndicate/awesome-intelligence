@@ -5352,5 +5352,12 @@
     "description": "Shows a public Telegram channel without an account or the app: exact subscriber count, description and newest posts with views and links, with CSV export.",
     "region": "GLOBAL",
     "tags": "identity,research"
+  },
+  {
+    "title": "Nanexplorer",
+    "link": "https://nanexplorer.com",
+    "description": "Block explorer for Nano (XNO): the balance, full send and receive history and representative of any nano_ address, and every block, for tracing Nano payments account to account.",
+    "region": "GLOBAL",
+    "tags": "asset,research"
   }
 ]
