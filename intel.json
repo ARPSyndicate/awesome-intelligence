@@ -5426,5 +5426,12 @@
     "description": "Look up a token by network and contract address to compare the source and destination assets listed for a cross-chain transfer.",
     "region": "GLOBAL",
     "tags": "asset,research"
+  },
+  {
+    "title": "WhoseNo",
+    "link": "https://www.whoseno.com/",
+    "description": "Reverse phone lookup that shows user-submitted spam and scam reports about a number, with lookup sections for 27 countries.",
+    "region": "GLOBAL",
+    "tags": "clearweb,identity"
   }
 ]
