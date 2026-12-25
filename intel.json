@@ -5335,5 +5335,15 @@
     "description": "Unofficial scraper that returns Google News results for a query, date range, country and language (title, source, publication date, snippet and link) as JSON, for monitoring coverage of a person, company or event. Paid per result on Apify.",
     "region": "GLOBAL",
     "tags": "clearweb,research"
+  },
+  {
+    "title": "FinHot",
+    "link": "https://finhot.wangdada8208.xyz/en",
+    "description": "Free bilingual China and global financial news intelligence with ranked hot topics, daily and weekly briefings, RSS feeds, a read-only REST API v1 (OpenAPI), and a remote MCP server with no API key required.",
+    "region": "GLOBAL",
+    "tags": "clearweb,artificial-intelligence,research",
+    "social": [
+      "https://github.com/wangdada8208/finhot-mcp"
+    ]
   }
 ]
