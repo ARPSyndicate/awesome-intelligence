@@ -5399,5 +5399,15 @@
     "description": "Browser DNS leak test that triggers four single-use lookups and names the resolvers that actually answered, with their country and operator, so you can see whether DNS traffic leaves a VPN tunnel.",
     "region": "GLOBAL",
     "tags": "clearweb,privacy"
+  },
+  {
+    "title": "Sophon PDF Redaction Leak Checker",
+    "link": "https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/",
+    "description": "Zero-upload browser and MIT CLI tool that inspects PDF bytes and FlateDecode streams locally for fake black-box overlay redactions, residual DocInfo/XMP metadata, and incremental %%EOF revision history.",
+    "region": "GLOBAL",
+    "tags": "privacy,research",
+    "social": [
+      "https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark"
+    ]
   }
 ]
