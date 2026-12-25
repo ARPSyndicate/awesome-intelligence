@@ -5426,5 +5426,15 @@
     "description": "Look up a token by network and contract address to compare the source and destination assets listed for a cross-chain transfer.",
     "region": "GLOBAL",
     "tags": "asset,research"
+  },
+  {
+    "title": "DomainKits MCP",
+    "link": "https://domainkits.com/mcp",
+    "description": "Domain data MCP server for AI assistants, with 30 tools covering newly registered, expired and deleted domains, WHOIS and RDAP, DNS, reverse nameservers, typosquats and backlinks.",
+    "region": "GLOBAL",
+    "tags": "clearweb,asset,artificial-intelligence",
+    "social": [
+      "https://github.com/ABTdomain/domainkits-mcp"
+    ]
   }
 ]
