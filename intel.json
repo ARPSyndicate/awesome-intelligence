@@ -5385,5 +5385,12 @@
       "https://x.com/whoisfreaks",
       "https://github.com/WhoisFreaks"
     ]
+  },
+  {
+    "title": "SOLAS Intel",
+    "link": "https://solasintel.com/zero-days/",
+    "description": "Lists zero-days and exploited vulnerabilities in priority order (P0 to P3), with their sources, exploitation status, proof of concept and fix.",
+    "region": "GLOBAL",
+    "tags": "threat,clearweb,research"
   }
 ]
