@@ -5359,5 +5359,12 @@
     "description": "Block explorer for Nano (XNO): the balance, full send and receive history and representative of any nano_ address, and every block, for tracing Nano payments account to account.",
     "region": "GLOBAL",
     "tags": "asset,research"
+  },
+  {
+    "title": "AI Comment Exporter",
+    "link": "https://aicommentexporter.com/",
+    "description": "Reads public comments on YouTube, TikTok, Instagram, X and Reddit posts from a link, with search and filters; first 500 free, full CSV/XLSX/JSON export is paid.",
+    "region": "GLOBAL",
+    "tags": "clearweb,research"
   }
 ]
