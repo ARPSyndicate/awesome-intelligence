@@ -5373,5 +5373,17 @@
     "description": "Looks up a Chinese company on Tianyancha by name, credit code or link and returns its legal representative, registered capital, status, shareholders, investments and executives as one record, without a login.",
     "region": "CHINA",
     "tags": "clearweb,research"
+  },
+  {
+    "title": "WhoisFreaks",
+    "link": "https://whoisfreaks.com/tools",
+    "description": "Domain and IP lookups: live, historical and reverse WHOIS, DNS records and DNS history, subdomains, SSL certificates, IP geolocation and domain reputation, with APIs and an MCP server.",
+    "region": "GLOBAL",
+    "tags": "clearweb,threat,asset",
+    "social": [
+      "https://www.linkedin.com/company/whoisfreaks/",
+      "https://x.com/whoisfreaks",
+      "https://github.com/WhoisFreaks"
+    ]
   }
 ]
