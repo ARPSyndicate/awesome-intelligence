@@ -5366,5 +5366,12 @@
     "description": "Reads public comments on YouTube, TikTok, Instagram, X and Reddit posts from a link, with search and filters; first 500 free, full CSV/XLSX/JSON export is paid.",
     "region": "GLOBAL",
     "tags": "clearweb,research"
+  },
+  {
+    "title": "Tianyancha Company Scraper",
+    "link": "https://apify.com/getascraper/tianyancha-company-scraper",
+    "description": "Looks up a Chinese company on Tianyancha by name, credit code or link and returns its legal representative, registered capital, status, shareholders, investments and executives as one record, without a login.",
+    "region": "CHINA",
+    "tags": "clearweb,research"
   }
 ]
