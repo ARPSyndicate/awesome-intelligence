@@ -5392,5 +5392,12 @@
     "description": "Lists zero-days and exploited vulnerabilities in priority order (P0 to P3), with their sources, exploitation status, proof of concept and fix.",
     "region": "GLOBAL",
     "tags": "threat,clearweb,research"
+  },
+  {
+    "title": "AnonymFlow DNS Leak Test",
+    "link": "https://www.anonymflow.com/en/tools/dns-leak-test",
+    "description": "Browser DNS leak test that triggers four single-use lookups and names the resolvers that actually answered, with their country and operator, so you can see whether DNS traffic leaves a VPN tunnel.",
+    "region": "GLOBAL",
+    "tags": "clearweb,privacy"
   }
 ]
