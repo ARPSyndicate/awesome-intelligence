@@ -5426,5 +5426,15 @@
     "description": "Look up a token by network and contract address to compare the source and destination assets listed for a cross-chain transfer.",
     "region": "GLOBAL",
     "tags": "asset,research"
+  },
+  {
+    "title": "LASIIMOV Rug Check",
+    "link": "https://lasiimov.com/check",
+    "description": "Look up a memecoin by contract, pair address or ticker to see its age, pool size, share held by the ten largest wallets, whether new coins can be minted, whether it can be sold and whether a pool lock was found.",
+    "region": "GLOBAL",
+    "tags": "asset,research",
+    "social": [
+      "https://github.com/lasiimov-app"
+    ]
   }
 ]
