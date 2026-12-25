@@ -5321,5 +5321,12 @@
     "description": "Free infostealer exposure search for email addresses, usernames, domains and IPs, with no account needed. For a domain it shows the subdomains and login URLs seen on infected machines. Also available as a free API.",
     "region": "GLOBAL",
     "tags": "identity,threat"
+  },
+  {
+    "title": "IntelCue Subdomain Finder",
+    "link": "https://www.intelcue.ai/tools/subdomain-finder",
+    "description": "Free subdomain finder that lists a domain's subdomains found in public Certificate Transparency logs, newest first, with first-seen dates, a NEW tag for hosts first seen in the last 90 days and CSV export, without signup.",
+    "region": "GLOBAL",
+    "tags": "clearweb"
   }
 ]
