@@ -5314,5 +5314,15 @@
     "description": "Daily verified U.S. SEC EDGAR Form D operating startup funding raises with pooled funds/SPVs stripped, capital deltas, verified domains, ATS hiring signals, free JSON API, Clay CSV, and stdio MCP server.",
     "region": "U.S.A.",
     "tags": "asset,research"
+  },
+  {
+    "title": "Local Gov Audit Kit",
+    "link": "https://github.com/TaxDollarWatch/local-gov-audit-kit",
+    "description": "MIT-licensed toolkit for auditing local government spending with public records, including request templates, AI agent skills, and Python scripts for spending-anomaly and vendor cross-checks.",
+    "region": "U.S.A.",
+    "tags": "clearweb,research,artificial-intelligence",
+    "social": [
+      "https://github.com/TaxDollarWatch/local-gov-audit-kit"
+    ]
   }
 ]
