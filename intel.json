@@ -5328,5 +5328,12 @@
     "description": "Free subdomain finder that lists a domain's subdomains found in public Certificate Transparency logs, newest first, with first-seen dates, a NEW tag for hosts first seen in the last 90 days and CSV export, without signup.",
     "region": "GLOBAL",
     "tags": "clearweb"
+  },
+  {
+    "title": "Google News Scraper (Apify)",
+    "link": "https://apify.com/johnvc/GoogleNewsAPI",
+    "description": "Unofficial scraper that returns Google News results for a query, date range, country and language (title, source, publication date, snippet and link) as JSON, for monitoring coverage of a person, company or event. Paid per result on Apify.",
+    "region": "GLOBAL",
+    "tags": "clearweb,research"
   }
 ]
