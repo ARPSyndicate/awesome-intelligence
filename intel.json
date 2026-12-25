@@ -5430,7 +5430,7 @@
   {
     "title": "DomainKits MCP",
     "link": "https://domainkits.com/mcp",
-    "description": "Domain lookup MCP server for AI assistants: search newly registered domains by keyword or browse them by TLD, with filters for date, length, nameserver, MX and more. Reverse nameserver (NS) lookup, plus WHOIS and RDAP, DNS, expired domains and typosquats. 30 tools.",
+    "description": "Domain lookup MCP server for AI assistants: search newly registered domains by keyword or browse them by TLD, with filters for date, length, nameserver, MX and more: 60 days of data across major TLDs, updated every 15 minutes. Reverse nameserver (NS) lookup, updated daily, plus WHOIS and RDAP, DNS, expired domains and typosquats. 30 tools.",
     "region": "GLOBAL",
     "tags": "clearweb,asset,artificial-intelligence",
     "social": [
