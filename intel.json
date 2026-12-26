@@ -5426,5 +5426,12 @@
     "description": "Look up a token by network and contract address to compare the source and destination assets listed for a cross-chain transfer.",
     "region": "GLOBAL",
     "tags": "asset,research"
+  },
+  {
+    "title": "Unduhku",
+    "link": "https://unduhku.com/",
+    "description": "Browser-based TikTok downloader that saves public posts as watermark-free MP4, muted MP4, MP3/M4A audio or Photo Mode slides as JPG/ZIP without login, for archiving social media evidence.",
+    "region": "GLOBAL",
+    "tags": "clearweb,research"
   }
 ]
