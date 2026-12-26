@@ -5426,5 +5426,15 @@
     "description": "Look up a token by network and contract address to compare the source and destination assets listed for a cross-chain transfer.",
     "region": "GLOBAL",
     "tags": "asset,research"
+  },
+  {
+    "title": "Deleted Tweets Finder",
+    "link": "https://deletedtweetsfinder.com/",
+    "description": "Queries Wayback Machine CDX indexes across twitter.com, x.com, and mobile.twitter.com, decodes 64-bit Snowflake timestamps, and cross-checks live X availability without requiring an X login.",
+    "region": "GLOBAL",
+    "tags": "clearweb,identity,research",
+    "social": [
+      "https://github.com/liuyan-wjy/x-snowflake-wayback-kit"
+    ]
   }
 ]
