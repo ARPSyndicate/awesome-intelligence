@@ -5426,5 +5426,12 @@
     "description": "Look up a token by network and contract address to compare the source and destination assets listed for a cross-chain transfer.",
     "region": "GLOBAL",
     "tags": "asset,research"
+  },
+  {
+    "title": "OpenPageScore",
+    "link": "https://openpagescore.com/",
+    "description": "Looks up a domain in the Common Crawl web graph of about 211 million domains and lists the domains linking to it, the domains it links to, domains sharing its link sources, its hosts and its history since 2018.",
+    "region": "GLOBAL",
+    "tags": "clearweb,research"
   }
 ]
