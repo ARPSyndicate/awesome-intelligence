@@ -5421,6 +5421,13 @@
     ]
   },
   {
+    "title": "Open Blockchain AML",
+    "link": "https://github.com/randomfish-svg/Open-Blockchain-AML",
+    "description": "Checks crypto wallet addresses against sanctions lists and known labels and visualizes direct transfers on Bitcoin and supported EVM networks.",
+    "region": "GLOBAL",
+    "tags": "asset,research"
+  },
+  {
     "title": "Bitpont Bridge Routes",
     "link": "https://www.bitpont.com/bridge/routes/",
     "description": "Look up a token by network and contract address to compare the source and destination assets listed for a cross-chain transfer.",
