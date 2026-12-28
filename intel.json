@@ -5426,5 +5426,15 @@
     "description": "Look up a token by network and contract address to compare the source and destination assets listed for a cross-chain transfer.",
     "region": "GLOBAL",
     "tags": "asset,research"
+  },
+  {
+    "title": "Social Fetch",
+    "link": "https://www.socialfetch.dev",
+    "description": "API and hosted MCP server that returns public posts, profiles, comments and video transcripts from TikTok, Instagram, X, YouTube, Reddit, LinkedIn and other platforms as JSON; first 100 credits free, then paid.",
+    "region": "GLOBAL",
+    "tags": "clearweb,research",
+    "social": [
+      "https://github.com/social-freak-ltd"
+    ]
   }
 ]
