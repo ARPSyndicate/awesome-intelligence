@@ -5426,5 +5426,15 @@
     "description": "Look up a token by network and contract address to compare the source and destination assets listed for a cross-chain transfer.",
     "region": "GLOBAL",
     "tags": "asset,research"
+  },
+  {
+    "title": "UpvotePulse",
+    "link": "https://upvotepulse.com/",
+    "description": "Independent read-only Reddit public data API, keyword monitor, and hosted MCP server for researching subreddits, posts, nested comments, and author snapshots with private Atom feeds and signed webhooks.",
+    "region": "GLOBAL",
+    "tags": "clearweb,research",
+    "social": [
+      "https://github.com/upvotepulse"
+    ]
   }
 ]
