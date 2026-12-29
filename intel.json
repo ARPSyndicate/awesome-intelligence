@@ -5426,5 +5426,12 @@
     "description": "Look up a token by network and contract address to compare the source and destination assets listed for a cross-chain transfer.",
     "region": "GLOBAL",
     "tags": "asset,research"
+  },
+  {
+    "title": "MyOSINT EXIF Viewer",
+    "link": "https://www.myosintapp.com/exif-viewer.html",
+    "description": "Inspect embedded camera, date and GPS fields in a local image and export a copy with photo metadata removed.",
+    "region": "GLOBAL",
+    "tags": "privacy,research"
   }
 ]
