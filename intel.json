@@ -5426,5 +5426,15 @@
     "description": "Look up a token by network and contract address to compare the source and destination assets listed for a cross-chain transfer.",
     "region": "GLOBAL",
     "tags": "asset,research"
+  },
+  {
+    "title": "CloseTG Channels",
+    "link": "https://channels.closetg.cc",
+    "description": "No-login web search engine, /llms.txt, Markdown/JSON views, and zero-auth remote MCP endpoint (POST /mcp) covering 98,000+ public Chinese Telegram channels and recent posts.",
+    "region": "GLOBAL",
+    "tags": "clearweb,research,artificial-intelligence",
+    "social": [
+      "https://github.com/ardour11121231/awesome-telegram-channels"
+    ]
   }
 ]
