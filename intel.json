@@ -5426,5 +5426,15 @@
     "description": "Look up a token by network and contract address to compare the source and destination assets listed for a cross-chain transfer.",
     "region": "GLOBAL",
     "tags": "asset,research"
+  },
+  {
+    "title": "Sumlator",
+    "link": "https://sumlator.com/explorer",
+    "description": "Zero-login passive web intelligence search engine over raw HTML, HTTP headers, DNS, reverse IP/ASN pivots, 126.1M-domain Common Crawl backlinks, and aggregate web CVE telemetry across 6.6M+ sites.",
+    "region": "GLOBAL",
+    "tags": "clearweb,threat,research",
+    "social": [
+      "https://github.com/tqpqpqp/sumlator-mcp"
+    ]
   }
 ]
