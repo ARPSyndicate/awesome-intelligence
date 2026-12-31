@@ -5426,5 +5426,12 @@
     "description": "Look up a token by network and contract address to compare the source and destination assets listed for a cross-chain transfer.",
     "region": "GLOBAL",
     "tags": "asset,research"
+  },
+  {
+    "title": "XMRList AML Check",
+    "link": "https://xmrlist.com/tools/aml-check",
+    "description": "Screens a crypto address or transaction against OFAC sanctioned addresses, stablecoin freezes and known ransomware addresses, and flags direct exposure to listed wallets. Covers Bitcoin, Litecoin, TRON, Ethereum and other EVM chains, with no sign-up.",
+    "region": "GLOBAL",
+    "tags": "asset,threat,research"
   }
 ]
