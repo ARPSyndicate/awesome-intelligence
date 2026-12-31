@@ -5430,7 +5430,7 @@
   {
     "title": "XMRList AML Check",
     "link": "https://xmrlist.com/tools/aml-check",
-    "description": "Screens a crypto address or transaction against OFAC sanctioned addresses, stablecoin freezes and known ransomware addresses, and flags direct exposure to listed wallets. Covers Bitcoin, Litecoin, TRON, Ethereum and other EVM chains, with no sign-up.",
+    "description": "Free tool that screens a Bitcoin, Litecoin, TRON, Ethereum or other EVM address or transaction against OFAC sanctioned addresses, stablecoin freezes and known ransomware addresses, and flags direct exposure to listed wallets.",
     "region": "GLOBAL",
     "tags": "asset,threat,research"
   }
