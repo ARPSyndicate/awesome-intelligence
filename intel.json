@@ -5470,5 +5470,12 @@
     "social": [
       "https://github.com/liuyan-wjy/x-snowflake-wayback-kit"
     ]
+  },
+  {
+    "title": "Open Blockchain AML",
+    "link": "https://github.com/randomfish-svg/Open-Blockchain-AML",
+    "description": "Checks crypto wallet addresses against sanctions lists and known labels and visualizes direct transfers on Bitcoin and supported EVM networks.",
+    "region": "GLOBAL",
+    "tags": "asset,research"
   }
 ]
