@@ -5460,5 +5460,15 @@
     "description": "Browser-based TikTok downloader that saves public posts as watermark-free MP4, muted MP4, MP3/M4A audio or Photo Mode slides as JPG/ZIP without login, for archiving social media evidence.",
     "region": "GLOBAL",
     "tags": "clearweb,research"
+  },
+  {
+    "title": "Deleted Tweets Finder",
+    "link": "https://deletedtweetsfinder.com/",
+    "description": "Queries Wayback Machine CDX indexes across twitter.com, x.com, and mobile.twitter.com, decodes 64-bit Snowflake timestamps, and cross-checks live X availability without requiring an X login.",
+    "region": "GLOBAL",
+    "tags": "clearweb,identity,research",
+    "social": [
+      "https://github.com/liuyan-wjy/x-snowflake-wayback-kit"
+    ]
   }
 ]
