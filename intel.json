@@ -5528,5 +5528,12 @@
     "social": [
       "https://github.com/ardour11121231/awesome-telegram-channels"
     ]
+  },
+  {
+    "title": "XMRList AML Check",
+    "link": "https://xmrlist.com/tools/aml-check",
+    "description": "Free tool that screens a Bitcoin, Litecoin, TRON, Ethereum or other EVM address or transaction against OFAC sanctioned addresses, stablecoin freezes and known ransomware addresses, and flags direct exposure to listed wallets.",
+    "region": "GLOBAL",
+    "tags": "asset,threat,research"
   }
 ]
