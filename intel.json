@@ -5545,5 +5545,15 @@
     "social": [
       "https://github.com/tqpqpqp/sumlator-mcp"
     ]
+  },
+  {
+    "title": "PDFFields PDF Redaction Checker",
+    "link": "https://www.pdffields.com/pdf-redaction-checker",
+    "description": "Checks PDFs in the browser for text beneath redaction boxes, hidden layers, and metadata that could reveal sensitive information.",
+    "region": "GLOBAL",
+    "tags": "privacy,research",
+    "social": [
+      "https://github.com/pdffields"
+    ]
   }
 ]
