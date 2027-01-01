@@ -5426,5 +5426,15 @@
     "description": "Look up a token by network and contract address to compare the source and destination assets listed for a cross-chain transfer.",
     "region": "GLOBAL",
     "tags": "asset,research"
+  },
+  {
+    "title": "DomainKits MCP",
+    "link": "https://domainkits.com/mcp",
+    "description": "Domain lookup MCP server for AI assistants: search newly registered domains by keyword or browse them by TLD, with filters for date, length, nameserver, MX and more: 60 days of data across major TLDs, updated every 15 minutes. Reverse nameserver (NS) lookup, updated daily, plus WHOIS and RDAP, DNS, expired domains and typosquats. 30 tools.",
+    "region": "GLOBAL",
+    "tags": "clearweb,asset,artificial-intelligence",
+    "social": [
+      "https://github.com/ABTdomain/domainkits-mcp"
+    ]
   }
 ]
