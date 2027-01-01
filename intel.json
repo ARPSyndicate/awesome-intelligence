@@ -5501,5 +5501,12 @@
     "description": "Inspect embedded camera, date and GPS fields in a local image and export a copy with photo metadata removed.",
     "region": "GLOBAL",
     "tags": "privacy,research"
+  },
+  {
+    "title": "PaperTape",
+    "link": "https://papertape.org",
+    "description": "Browser-local PDF editor, exact-KB compressor, plagiarism checker, and EXIF/C2PA metadata remover with zero server uploads and no login.",
+    "region": "GLOBAL",
+    "tags": "clearweb,privacy,research"
   }
 ]
