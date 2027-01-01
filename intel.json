@@ -5535,5 +5535,15 @@
     "description": "Free tool that screens a Bitcoin, Litecoin, TRON, Ethereum or other EVM address or transaction against OFAC sanctioned addresses, stablecoin freezes and known ransomware addresses, and flags direct exposure to listed wallets.",
     "region": "GLOBAL",
     "tags": "asset,threat,research"
+  },
+  {
+    "title": "Sumlator",
+    "link": "https://sumlator.com/explorer",
+    "description": "Zero-login passive web intelligence search engine over raw HTML, HTTP headers, DNS, reverse IP/ASN pivots, 126.1M-domain Common Crawl backlinks, and aggregate web CVE telemetry across 6.6M+ sites.",
+    "region": "GLOBAL",
+    "tags": "clearweb,threat,research",
+    "social": [
+      "https://github.com/tqpqpqp/sumlator-mcp"
+    ]
   }
 ]
