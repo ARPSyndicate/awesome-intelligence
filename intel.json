@@ -5426,5 +5426,15 @@
     "description": "Look up a token by network and contract address to compare the source and destination assets listed for a cross-chain transfer.",
     "region": "GLOBAL",
     "tags": "asset,research"
+  },
+  {
+    "title": "NOCTUA Open Index",
+    "link": "https://kkhomej33-netizen.github.io/noctua-open-index/",
+    "description": "Open empirical e-commerce, hiring, and web security benchmark index covering 68,113 Shopify/WooCommerce stores, 780,757 ATS jobs, and 7 reproducible public-data studies (4,050 audited sites/videos plus FDA DWPE and USITC censuses).",
+    "region": "GLOBAL",
+    "tags": "clearweb,research,artificial-intelligence",
+    "social": [
+      "https://github.com/kkhomej33-netizen/noctua-open-index"
+    ]
   }
 ]
