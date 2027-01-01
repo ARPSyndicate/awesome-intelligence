@@ -5446,5 +5446,12 @@
     "social": [
       "https://github.com/lasiimov-app"
     ]
+  },
+  {
+    "title": "WhoseNo",
+    "link": "https://www.whoseno.com/",
+    "description": "Reverse phone lookup that shows user-submitted spam and scam reports about a number, with lookup sections for 27 countries.",
+    "region": "GLOBAL",
+    "tags": "clearweb,identity"
   }
 ]
