@@ -5487,5 +5487,12 @@
     "social": [
       "https://github.com/social-freak-ltd"
     ]
+  },
+  {
+    "title": "OpenPageScore",
+    "link": "https://openpagescore.com/",
+    "description": "Looks up a domain in the Common Crawl web graph of about 211 million domains and lists the domains linking to it, the domains it links to, domains sharing its link sources, its hosts and its history since 2018.",
+    "region": "GLOBAL",
+    "tags": "clearweb,research"
   }
 ]
