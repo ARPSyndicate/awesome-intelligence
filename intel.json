@@ -5508,5 +5508,15 @@
     "description": "Browser-local PDF editor, exact-KB compressor, plagiarism checker, and EXIF/C2PA metadata remover with zero server uploads and no login.",
     "region": "GLOBAL",
     "tags": "clearweb,privacy,research"
+  },
+  {
+    "title": "UpvotePulse",
+    "link": "https://upvotepulse.com/",
+    "description": "Independent read-only Reddit public data API, keyword monitor, and hosted MCP server for researching subreddits, posts, nested comments, and author snapshots with private Atom feeds and signed webhooks.",
+    "region": "GLOBAL",
+    "tags": "clearweb,research",
+    "social": [
+      "https://github.com/upvotepulse"
+    ]
   }
 ]
