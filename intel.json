@@ -1,5 +1,16 @@
 [
   {
+    "title": "India Election Results Open Data (ChunavUpdate.com)",
+    "link": "https://chunavupdate.com/en/open-data/",
+    "description": "Free CC BY 4.0 JSON and CSV datasets of Indian election results (Lok Sabha, Vidhan Sabha and State Election Commission local polls) compiled from official Election Commission of India and SEC records.",
+    "region": "INDIA",
+    "tags": "clearweb,research",
+    "social": [
+      "https://github.com/chunavupdate/india-election-results-open-data",
+      "https://doi.org/10.5281/zenodo.25494139"
+    ]
+  },
+  {
     "title": "1Lookup",
     "social": [
       "https://linkedin.com/company/1lookup",
