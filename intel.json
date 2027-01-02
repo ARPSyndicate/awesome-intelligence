@@ -5565,5 +5565,15 @@
     "social": [
       "https://github.com/kkhomej33-netizen/noctua-open-index"
     ]
+  },
+  {
+    "title": "US Federal Contracts & SAM.gov Opportunities Monitor",
+    "link": "https://apify.com/hakuitachi/us-federal-contracts-monitor",
+    "description": "Paid pay-per-event tool that tracks US federal contract awards from USAspending and SAM.gov opportunities and detects changes between runs.",
+    "region": "U.S.A.",
+    "tags": "clearweb,research",
+    "social": [
+      "https://github.com/hakuitachi/us-federal-contracts-monitor-examples"
+    ]
   }
 ]
